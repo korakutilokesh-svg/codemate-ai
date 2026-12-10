@@ -15,7 +15,7 @@ function getClient(): GoogleGenAI {
   });
 }
 
-const MODEL_NAME = 'gemini-4-hydrogen';
+const MODEL_NAME = 'gemini-3.8-flash';
 const FALLBACK_MODEL_NAME = 'gemini-3.1-flash-lite';
 
 // Track temporary per-model cooldown when a model returns 429/RESOURCE_EXHAUSTED
